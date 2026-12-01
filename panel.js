@@ -59,9 +59,12 @@ function render(snap) {
       b.classList.add("selected");
       chosen = s;
       $("chosen").textContent = `${s.n}. ${s.title}`;
+      // the task box goes right under the chosen card and scrolls with the list
+      b.after($("compose"));
       $("compose").hidden = false;
       $("error").hidden = true;
       $("task").focus();
+      b.scrollIntoView({ block: "start", behavior: "smooth" });
     });
     list.append(b);
   }

@@ -20,7 +20,8 @@ h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: v
 .session .title { font-weight: 600; overflow-wrap: anywhere; }
 .session .meta { color: var(--hint); font-size: 13px; }
 .session .cur { color: var(--accent); }
-#compose { margin-top: 8px; position: sticky; bottom: 8px; }
+/* right under the chosen card, in the flow (seen live: a sticky block covered the list when the keyboard opened) */
+#compose { margin: -4px 0 12px; border: 2px solid var(--accent); }
 #chosen { margin: 0 0 6px; font-weight: 600; overflow-wrap: anywhere; }
 textarea { width: 100%; border-radius: 8px; border: 1px solid var(--hint); background: var(--bg); color: var(--text); font: inherit; padding: 8px; resize: vertical; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
